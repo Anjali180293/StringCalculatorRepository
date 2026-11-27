@@ -1,0 +1,6 @@
+@StringCalculator_HostAddress = http://localhost:5154
+
+GET {{StringCalculator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
